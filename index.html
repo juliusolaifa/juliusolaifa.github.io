@@ -1,316 +1,247 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta name="generator" content="HTML Tidy for Linux/x86 (vers 11 February 2007), see www.w3.org">
-    <style type="text/css">
-    /* Design Modified from: Deepak Pathak, Jon Barron, and Saurabh Gupta. Thanks to Jeff Donahue for email scamble.*/
-    a {
-    color: #1772d0;
-    text-decoration:none;
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Julius Olaifa, Ph.D. — Quantitative Analytics Specialist, statistical researcher, and scientific software developer. Research, publications, software, and teaching.">
+  <meta name="author" content="Julius Olaifa">
+  <meta name="color-scheme" content="light dark">
+  <title>Julius Olaifa | Statistics, Mathematics &amp; Computation</title>
+  <link rel="canonical" href="https://juliusolaifa.github.io/">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8f9; --surface: #fff; --ink: #192b3b;
+      --muted: #526170; --line: #d9e1e5; --accent: #086e70;
+      --soft: #e8f3f2; --shadow: 0 12px 36px rgba(25,43,59,.055);
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
     }
-    a:focus, a:hover {
-    color: #f09228;
-    text-decoration:none;
+    @media (prefers-color-scheme: dark) {
+      :root { color-scheme: dark; --bg: #10191f; --surface: #17232d;
+        --ink: #edf3f5; --muted: #b1c0ca; --line: #34444f;
+        --accent: #80d3cc; --soft: #1e393c; --shadow: none; }
     }
-    body,td,th {
-      font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-      font-size: 16px;
-      font-weight: 400
-    }
-    heading {
-      font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-      font-size: 17px; /* 19 */
-      font-weight: 600 /* 1000 */
-    }
-    hr
-    {
-      border: 0;
-      height: 1px;
-      background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
-    }
-    strong {
-      font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-      font-size: 16px;
-      font-weight: 600 /* 800 */
-    }
-    strongred {
-      font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-      color: 'red' ;
-      font-size: 16px
-    }
-    sectionheading {
-      font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-      font-size: 22px;
-      font-weight: 600
-    }
-    pageheading {
-      font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-      font-size: 38px;
-      font-weight: 400
-    }
-    .ImageBorder
-    {
-        border-width: 1px;
-        border-color: Black;
-    }
-    span.highlight {
-    background-color: #ffffd0;
-    }
-    </style>
-    <!--favicos-->
-    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://omni.okstate.edu/_resources_global/pattern-lab-v1/favicons/apple-touch-icon-144x144.png" />
-    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://omni.okstate.edu/_resources_global/pattern-lab-v1/favicons/apple-touch-icon-152x152.png" />
-    <link rel="icon" type="image/png" href="https://omni.okstate.edu/_resources_global/pattern-lab-v1/favicons/favicon-32x32.png" sizes="32x32" />
-    <link rel="icon" type="image/png" href="https://omni.okstate.edu/_resources_global/pattern-lab-v1/favicons/favicon-16x16.png" sizes="16x16" />
-    <link rel="shortcut icon" href="//omni.okstate.edu/_resources_global/pattern-lab-v1/favicons/favicon.ico" />
-
-    <!-- <script type="text/javascript" src="js/hidebib.js"></script> -->
-    <title>Julius Olaifa</title>
-    <meta name="Julius Olaifa's Homepage" http-equiv="Content-Type" content="Julius Olaifa's Homepage">
-    <link href='https://fonts.googleapis.com/css?family=Titillium+Web:400,600,400italic,600italic,300,300italic' rel='stylesheet' type='text/css'>
-    <!-- Start : Google Analytics Code -->
-    <!-- <script>
-      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-      ga('create', 'UA-64069893-1', 'auto');
-      ga('send', 'pageview');
-    </script> -->
-    <!-- End : Google Analytics Code -->
-    <!-- Scramble Script by Jeff Donahue -->
-    <!-- <script src="js/scramble.js"></script> -->
-  </head>
-
-<body>
-  <table width="840" border="0" align="center" border="0" cellspacing="0" cellpadding="20">
-    <tr><td>
-  <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-    <p align="center">
-      <pageheading>Julius Olaifa</pageheading><br>
-      <!-- <b>email</b>:&nbsp
-      <font id="email" style="display:inline;">
-        <noscript><i>Please enable Javascript to view</i></noscript>
-      </font>
-      <script>
-      emailScramble = new scrambledString(document.getElementById('email'),
-          'emailScramble', 'umepc@aah.tud.skdc',
-          [18,13,16,2,12,8,6,3,5,15,4,14,17,11,10,7,1,9]);
-      </script> -->
-      <b>email</b>: julius.olaifa@okstate.edu
-    </p>
-  
-    <tr>
-      <td width="32%" valign="top"><a href="images/JuliusOlaifa.jpg"><img src="images/JuliusOlaifa.jpg" width="100%" style="border-radius:15px"></a>
-      <p align=center>
-      <a href="data/JuliusOlaifa-CV.pdf" target="_blank">CV</a> |
-      <a href="data/JuliusOlaifa-bio.txt" target="_blank">Bio</a> |
-      <a href="https://scholar.google.com/citations?user=UPEnU9UAAAAJ&hl=en&oi=ao">Google Scholar</a> <br/>
-      <a href="https://github.com/juliusolaifa">Github</a> |
-      <a href="https://www.linkedin.com/in/jbolaifa/">LinkedIn</a> |
-      <a href="https://twitter.com/jbolaifa">Twitter</a> <br/>
-      <p align=center style="margin-top:-8px;" ><a href="https://twitter.com/jbolaifa" class="twitter-follow-button" data-show-count="false">Follow @jbolaifa</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></p>
-      </p>
-      </td>
-      <td width="68%" valign="top" align="justify">
-      <p>Driven, meticulous, and highly analytical, Julius Olaifa is a dedicated Ph.D. candidate specializing in statistical genetics. With a passion for uncovering genetic patterns, solving complex problems, and extracting valuable insights from genomic data, Julius possesses a deep understanding of statistical concepts as they apply to genetics. He is known for his strong work ethic, intellectual curiosity, and commitment to academic excellence.</p>
-  
-      <p>
-        Concurrently, I am also a Computer Science Masters student with a focus on computational biology, I aim to continue exploring innovative ways to apply computational techniques to biological problems. I plan to collaborate with researchers in both computer science and biology to tackle challenges related to genomics, proteomics, drug discovery, and personalized medicine. I aspires to contribute to the development of computational tools and algorithms that advance our understanding of biological systems and improve human health.
-      </p>
-
-      </td>
-    </tr>
-  </table>
-
-  <hr/>
-
-  <div class='section_div' id='Research'>
-  <table width="100%" width="100%" align="center" border="0" cellspacing="0" cellpadding="8" style="margin-left:15px">
-  <tr><td><sectionheading>Research Interest</sectionheading></td></tr>
-  <tr><td>
-    <p>
-      Genomic data holds a treasure trove of information, and statistics and bioinformatics provides the tools and techniques to mine this data for meaningful insights. I am enthusiastic about working with genomic datasets, utilizing statistical models and bioinformatics algorithms to analyze DNA and RNA sequences, predicting protein structures, and understanding genetic variations. By integrating statistical methods and computational methods with genomic analysis, I strive to contribute to advancements in precision medicine, genetic engineering, and personalized healthcare.
-    </p>
-  <tr><td></td></tr>
-  </table>
-  </div>
-
-  <hr/>
-
-  <!-- <table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
-    <tr><td>
-      <sectionheading>&nbsp;&nbsp;News</sectionheading>
-      <ul>
-      <li><b>May 2023</b>: Paper on Domain Adaptation submitted and under-review in NeurIPS 2023.</li>
-      <li><b>Apr 2023</b>: Volunteered to serve as a feedback provider for the 2023 <a href="https://research.okstate.edu/student-research/undergrad-research-symposium/" target="_blank">undergraduate research symposium</a>  at Oklahoma State University.</li>
-      <li><b>Mar 2023</b>: Will be presenting my paper during the ACM/IEEE International Conference on Human-Robot Interaction in Stockholm, Sweden. <a href="https://arxiv.org/pdf/2303.05539.pdf">HRI'23 paper</a>.</li>
-      <li><b>Feb 2023</b>: Featured in OSU News for building app for local lake <a href="https://news.okstate.edu/articles/arts-sciences/2023/computer-science-student-creates-mobile-app-for-lake-mcmurtry.html" target="_blank">here</a>.</li>
-      <li><b>Jan 2023</b>: First, first-author paper accepted in HRI 2023 <a href="https://arxiv.org/pdf/2303.05539.pdf">here</a>.</li>
-      <li><b>Dec 2022</b>: Will be a reviewer for the 18th Annual ACM/IEEE International Conference on Human Robot Interaction (<a href="https://humanrobotinteraction.org/2023/" target="_blank">HRI'23</a>).</li>
-      <a href="javascript:toggleblock('news')">---- show more ----</a>
-      <div id="news" style="display:none">
-      <li><b>Jul 2022</b>: Volunteered to serve as a feedback provider for the 2022 <a href="https://cas.okstate.edu/department_of_computer_science/reu/" target="_blank">NSF REU (Research Experience for Undergraduates)</a> summer program  at Oklahoma State University.</li>
-      <li><b>Mar 2022</b>: Won the <a href="https://news.okstate.edu/articles/cowboy-innovations/2022/2022hackathonawards.html" target="_blank">2022 ACM/OSU App Center Hackathon</a>.</li>
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.75 var(--sans); }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    img { max-width: 100%; display: block; }
+    h1,h2,h3,p { margin-top: 0; }
+    h1,h2 { font-family: var(--serif); font-weight: 400; line-height: 1.16; }
+    h1 { font-size: clamp(2.8rem, 6vw, 4.7rem); letter-spacing: -.055em; margin-bottom: .85rem; }
+    h2 { font-size: clamp(1.85rem, 3vw, 2.45rem); letter-spacing: -.028em; margin-bottom: 1.35rem; }
+    h3 { font-size: 1.06rem; line-height: 1.5; margin-bottom: .5rem; }
+    p { margin-bottom: 1rem; }
+    .wrap { width: min(1080px, calc(100% - 64px)); margin-inline: auto; }
+    .skip { position: absolute; left: 1rem; top: -100px; padding: .6rem 1rem; background: var(--surface); z-index: 10; }
+    .skip:focus { top: 1rem; }
+    header { border-top: 5px solid var(--accent); border-bottom: 1px solid var(--line); background: var(--surface); }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; padding-block: 1.2rem; }
+    .brand { color: var(--ink); text-decoration: none; font-family: var(--serif); font-size: 1.25rem; }
+    nav { display: flex; gap: .35rem 1.4rem; flex-wrap: wrap; font-size: .82rem; }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    nav a:hover { color: var(--accent); }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 3.6rem; align-items: center; padding-block: 4.5rem 3.8rem; }
+    .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .16em; font-weight: 700; font-size: .69rem; margin-bottom: .9rem; }
+    .role { font-size: clamp(1.05rem, 2.5vw, 1.32rem); font-weight: 600; margin-bottom: .35rem; }
+    .credentials { color: var(--muted); font-size: .94rem; margin-bottom: 1.45rem; }
+    .hero-intro { max-width: 680px; font-size: 1.06rem; }
+    .portrait { margin: 0; }
+    .portrait img { width: 100%; border-radius: 5px; border: 1px solid var(--line); box-shadow: var(--shadow); }
+    .links { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.3rem; }
+    .links a { border: 1px solid var(--line); background: var(--surface); padding: .38rem .85rem; text-decoration: none; font-size: .83rem; font-weight: 600; border-radius: 4px; }
+    .links a:hover { border-color: var(--accent); }
+    .links .primary { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+    section { padding-block: 2.6rem; border-top: 1px solid var(--line); }
+    .section-grid { display: grid; grid-template-columns: 235px minmax(0, 1fr); gap: 2.2rem; }
+    .section-grid h2 { margin: .2rem 0 1rem; }
+    .body-copy p:last-child { margin-bottom: 0; }
+    .interest-tags { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1.25rem; }
+    .interest-tags span { font-size: .76rem; border: 1px solid var(--line); border-radius: 3px; padding: .2rem .6rem; color: var(--muted); }
+    .timeline { display: grid; gap: 1.35rem; }
+    .timeline-item { border-left: 2px solid var(--line); padding-left: 1.1rem; }
+    .timeline-item p { margin: 0; }
+    .meta { color: var(--muted); font-size: .85rem; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+    .card { display: flex; flex-direction: column; padding: 1.6rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); box-shadow: var(--shadow); }
+    .card h3 { font-family: var(--serif); font-size: 1.55rem; font-weight: 400; }
+    .card .subtitle { font-size: .9rem; color: var(--muted); line-height: 1.5; }
+    .card .description { font-size: .94rem; }
+    .card .action { margin-top: auto; padding-top: .8rem; display: flex; gap: .5rem 1rem; flex-wrap: wrap; font-size: .85rem; font-weight: 600; }
+    .card .facts { border-top: 1px solid var(--line); padding-top: .9rem; color: var(--muted); font-size: .8rem; }
+    .pub { display: grid; grid-template-columns: 112px minmax(0,1fr); gap: 1.3rem; padding-block: 1.35rem; border-bottom: 1px solid var(--line); }
+    .pub:first-child { padding-top: 0; }
+    .pub:last-child { border-bottom: 0; padding-bottom: 0; }
+    .pub img { border: 1px solid var(--line); border-radius: 3px; background: #fff; }
+    .pub h3 { margin-bottom: .35rem; }
+    .pub h3 a { text-decoration: none; color: var(--ink); }
+    .pub h3 a:hover { color: var(--accent); }
+    .pub p { margin-bottom: .4rem; }
+    .pub-links { display: flex; gap: 1rem; font-size: .85rem; }
+    details { margin-top: .6rem; font-size: .9rem; }
+    summary { cursor: pointer; color: var(--accent); font-size: .84rem; }
+    details p { margin: .7rem 0 0 !important; }
+    .resource { background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 1.1rem 1.3rem; margin-top: 1.6rem; }
+    .resource p { margin: 0; }
+    .teaching { list-style: none; margin: 0; padding: 0; }
+    .teaching li { padding: .85rem 0; border-bottom: 1px solid var(--line); }
+    .teaching li:first-child { padding-top: 0; }
+    .teaching li:last-child { border: 0; padding-bottom: 0; }
+    .teaching a { font-weight: 600; text-decoration: none; }
+    .teaching .meta { display: block; margin-top: .2rem; }
+    footer { background: var(--surface); border-top: 1px solid var(--line); padding-block: 1.8rem; font-size: .79rem; color: var(--muted); }
+    footer p { margin: .3rem 0; }
+    .footer-flex { display: flex; gap: .5rem 2rem; flex-wrap: wrap; justify-content: space-between; }
+    @media(max-width: 800px) { .wrap { width: calc(100% - 40px); } .hero { gap: 2rem; grid-template-columns: 1fr 175px; padding-block: 3rem; } .section-grid { grid-template-columns: 1fr; gap: .3rem; } }
+    @media(max-width: 540px) { .hero { grid-template-columns: 1fr; gap: 1.5rem; } .portrait { grid-row: 1; width: 135px; } .cards { grid-template-columns: 1fr; } .pub { grid-template-columns: 1fr; gap: .8rem; } .pub img { width: 95px; } .topbar { align-items: flex-start; flex-direction: column; } section { padding-block: 2rem; } }
+    @media print { body { background: white; color: #172b3b; font-size: 11pt; } nav,.skip { display: none; } .wrap { width: 100%; } .card { box-shadow: none; break-inside: avoid; } .hero { padding-block: 1.5rem; } section { padding-block: 1.3rem; } }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#top">Julius Olaifa</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#software">Software &amp; books</a>
+        <a href="#publications">Publications</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Quantitative analytics &nbsp; / &nbsp; Research &nbsp; / &nbsp; Computing</p>
+        <h1>Julius Olaifa, Ph.D.</h1>
+        <p class="role">Quantitative Analytics Specialist at Wells Fargo</p>
+        <p class="credentials">Ph.D. in Statistics &nbsp;·&nbsp; Master's in Computer Science</p>
+        <p class="hero-intro">I am a quantitative professional and statistical researcher with broad interests in mathematics, statistics, computer science, and quantitative finance. I am drawn to fundamental questions about uncertainty, learning, information, and computation, and to the ways mathematical ideas can advance scientific understanding.</p>
+        <div class="links" aria-label="Professional links">
+          <a class="primary" href="data/JuliusOlaifa-CV.pdf">Curriculum vitae</a>
+          <a href="https://scholar.google.com/citations?user=UPEnU9UAAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://github.com/juliusolaifa">GitHub</a>
+          <a href="https://www.linkedin.com/in/jbolaifa/">LinkedIn</a>
+          <a href="mailto:jbolaifa@gmail.com">Email</a>
+        </div>
       </div>
+      <figure class="portrait"><a href="images/JuliusOlaifa.jpg"><img src="images/JuliusOlaifa.jpg" alt="Portrait of Julius Olaifa"></a></figure>
+    </div>
+
+    <section id="research" class="section-grid" aria-labelledby="research-title">
+      <h2 id="research-title">Research interests</h2>
+      <div class="body-copy">
+        <p>My intellectual interests lie in the foundations of mathematical and computational science. I am interested in how abstract structures, probabilistic models, and algorithms help us understand complex phenomena, and how new mathematical perspectives can change the way we formulate and solve problems.</p>
+        <p>In mathematics and statistics, I am interested in probability, analysis, algebra and geometry, statistical theory, and the principles governing inference under uncertainty. Questions about identifiability, approximation, learning, prediction, and the limits of mathematical models are especially compelling to me.</p>
+        <p>My computational interests extend to algorithms, numerical analysis, optimization, programming languages, and the theoretical foundations of machine learning and artificial intelligence. I am interested both in developing new computational methods and in understanding why they work, when they fail, and what makes them reliable and efficient.</p>
+        <p>I am also interested in financial mathematics, stochastic modeling, risk, and decision-making under uncertainty, as well as the application of mathematical and statistical reasoning to genetics, genomics, biology, and other scientific disciplines. I value the interplay between theoretical questions and problems arising from real-world phenomena.</p>
+        <p>Across these areas, I pursue independent research and scientific software development, with an emphasis on mathematical rigor, reproducibility, and making computational knowledge accessible.</p>
+      </div>
+    </section>
+
+    <section id="experience" class="section-grid" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience &amp; education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Quantitative Analytics Specialist</h3>
+          <p>Wells Fargo</p>
+          <p class="meta">July 2025 – Present</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Ph.D. in Statistics</h3>
+          <p><a href="https://statistics.okstate.edu/">Oklahoma State University</a></p>
+        </div>
+        <div class="timeline-item">
+          <h3>Master's degree in Computer Science</h3>
+          <p><a href="https://cas.okstate.edu/department_of_computer_science/">Oklahoma State University</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="software" aria-labelledby="software-title">
+      <h2 id="software-title">Scientific software &amp; books</h2>
+      <div class="cards">
+        <article class="card">
+          <p class="eyebrow">Open-source R software</p>
+          <h3>ScientiVis</h3>
+          <p class="subtitle">Scientific Visualization and Graphical Integrity</p>
+          <p class="description">An R package for representing statistical results, visualizing uncertainty, auditing declared graphical representations, and composing publication-quality scientific figures. Designed to support reproducible visualization workflows.</p>
+          <p class="facts">MIT license · Initial release 0.1.0 · 53 public R interfaces</p>
+          <div class="action"><a href="https://juliusolaifa.github.io/ScientiVis/">Documentation</a><a href="https://github.com/juliusolaifa/ScientiVis">Source code</a><a href="https://github.com/juliusolaifa/ScientiVis/releases/latest">Release</a></div>
+        </article>
+        <article class="card">
+          <p class="eyebrow">Free online textbook</p>
+          <h3>Scientific Visualization with ScientiVis</h3>
+          <p class="subtitle">Principles, Practice, and Reproducible Graphics in R</p>
+          <p class="description">A textbook connecting statistical reasoning, graphical perception, uncertainty representation, and reproducible scientific communication through explanations and practical examples in R.</p>
+          <p class="facts">Initial edition · 6 chapters · 105 figures · 155 graphical panels</p>
+          <div class="action"><a href="https://juliusolaifa.github.io/ScientiVis-Book/">Read online</a><a href="https://github.com/juliusolaifa/ScientiVis-Book">Book repository</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="section-grid" aria-labelledby="publications-title">
+      <h2 id="publications-title">Selected publications</h2>
+      <div>
+        <article class="pub">
+          <a href="papers/Earthline2023.pdf"><img src="images/earthline.png" alt="Thumbnail of the 2023 Earthline publication" loading="lazy"></a>
+          <div>
+            <h3><a href="papers/Earthline2023.pdf">On Poisson-Samade Distribution: Its Applications in Modelling Count Data</a></h3>
+            <p class="meta">S. A. Aderoju, I. Adeniyi, J. B. Olaifa, and A. Olaosebikan</p>
+            <p class="meta"><em>Earthline Journal of Mathematical Sciences</em>, 2023</p>
+            <div class="pub-links"><a href="papers/Earthline2023.pdf">PDF</a><a href="https://earthlinepublishers.com/index.php/ejms/article/view/710/438">Publisher</a></div>
+            <details><summary>Abstract</summary><p>A new mixed Poisson model is proposed as a better alternative for modelling count data in the presence of overdispersion and/or heavy-tail. The mathematical properties of the model were derived. The maximum likelihood estimation method is employed to estimate the model’s parameters and its applications to the three real data sets discussed. The model is used to model sets of frequencies that have been used in different literature on the subject. The results of the new model were compared with Poisson, Negative Binomial and Generalized Poisson-Sujatha distributions (POD, NBD and GPSD, respectively). The parameter estimates expected frequencies and the goodness-of-fit statistics under each model are computed using R software. The results show that the proposed PSD fits better than POD, NBD and GPSD for all the data sets considered. Hence, PSD is a better alternative provided to model count data exhibiting overdispersion property.</p></details>
+          </div>
+        </article>
+        <article class="pub">
+          <a href="papers/Ejasa2014.pdf"><img src="images/ejasa.png" alt="Thumbnail of the 2014 EJASA publication" loading="lazy"></a>
+          <div>
+            <h3><a href="papers/Ejasa2014.pdf">A note on ridge regression modeling techniques</a></h3>
+            <p class="meta">W. B. Yahya and J. B. Olaifa</p>
+            <p class="meta"><em>EJASA</em>, 2014</p>
+            <div class="pub-links"><a href="papers/Ejasa2014.pdf">PDF</a><a href="http://siba-ese.unisalento.it/index.php/ejasa/article/view/12502/12464">Publisher</a></div>
+            <details><summary>Abstract</summary><p>In this study, the techniques of ridge regression model as alternative to the classical ordinary least square (OLS) method in the presence of correlated predictors were investigated. One of the basic steps for fitting efficient ridge regression models require that the predictor variables be scaled to unit lengths or to have zero means and unit standard deviations prior to parameters’ estimations. This was meant to achieve stable and efficient estimates of the parameters in the presence of multicollinearity in the data. However, despite the benefits of this variable transformation on ridge estimators, many published works on ridge regression practically ignored it in their parameters’ estimations. This work therefore examined the impacts of scaled collinear predictor variables on ridge regression estimators. Various results from simulation studies underscored the practical importance of scaling the predictor variables while fitting ridge regression models. A real life data set on import activities in the French economy was employed to validate the results from the simulation studies.</p></details>
+          </div>
+        </article>
+        <aside class="resource">
+          <p class="eyebrow">Research resource</p>
+          <p><strong>Heritability research poster</strong></p>
+          <p class="meta"><a href="papers/heritability_poster.pdf">View poster (PDF)</a> · <a href="https://scholar.google.com/citations?user=UPEnU9UAAAAJ&amp;hl=en">Google Scholar profile</a></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="teaching" class="section-grid" aria-labelledby="teaching-title">
+      <div><h2 id="teaching-title">Teaching</h2><p class="meta">Teaching Assistant<br>Oklahoma State University</p></div>
+      <ul class="teaching">
+        <li><a href="https://catalog.okstate.edu/search/?P=STAT%202013">STAT 2013 — Elementary Statistics (A)</a><span class="meta">Spring and Fall 2020, 2021, and 2022; Spring 2023</span></li>
+        <li><a href="https://catalog.okstate.edu/search/?P=STAT%204043">STAT 4043 — Applied Regression Analysis</a><span class="meta">Fall 2021</span></li>
+        <li><a href="https://catalog.okstate.edu/search/?P=STAT%205013">STAT 5013 — Statistics for Experimenters I</a><span class="meta">Fall 2021</span></li>
+        <li><a href="https://catalog.okstate.edu/search/?P=STAT%205513">STAT 5513 — Multivariate Analysis</a><span class="meta">Spring 2022</span></li>
       </ul>
-    </td></tr>
-  </table> -->
-  <embed src="papers/heritability_poster.pdf" width="600px" height="800px" type="application/pdf">
-  <hr/>
+    </section>
 
-  <div class='section_div' id='Teaching'>
-  <table width="100%" width="100%" align="center" border="0" cellspacing="0" cellpadding="8" style="margin-left:15px">
-  <tr><td><sectionheading>Teaching Assistant</sectionheading></td></tr>
-  <tr><td>
-    <a href="http://catalog.okstate.edu/search/?P=STAT%202013">STAT 2013: Elementary Statistics (A)</a> (Spring '20, Fall '20, Spring '21, Fall '21, Spring '22, Fall '22, Spring '23)</br>
-    <a href="http://catalog.okstate.edu/search/?P=STAT%204043">STAT 4043: Applied Regression Analysis</a> (Fall '21)</br>
-    <a href="http://catalog.okstate.edu/search/?P=STAT%205013">STAT 5013: Statistics for Experimenters I</a> (Fall '21')</br>
-    <a href="http://catalog.okstate.edu/search/?P=STAT%205513">STAT 5513: Multivariate Analysis</a> (Spring '22)</br>
-    <tr><td></td></tr>
-  </table>
-  </div>
-
-  <hr/>
-
-  <table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
-    <tr><td><sectionheading>&nbsp;&nbsp;Publications </sectionheading>(representative papers are <span class="highlight">highlighted</span>)</td></tr>
-  </table>
-  <table width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
-  <br/>
-  
-  <tr bgcolor="#ffffd0">
-    <td width="33%" valign="top" align="center"><a href="papers/Earthline2023.pdf">
-    <img src="images/earthline.png" alt="sym" width="90%" style="padding-top:1px;padding-bottom:1px;border-radius:15px">
-    <!-- ;border:1px solid black -->
-    </a></td>
-    <td width="67%" valign="top">
-      <p><a href="papers/Earthline2023.pdf" id="HRI23">
-      <heading>On Poisson-Samade Distribution: Its Applications in Modelling Count Data</heading></a><br>
-      S.A Aderoju; I. Adeniyi; J.B Olaifa; A. Olaosebikan<br>
-      EARTHLINE 2023
-      </p>
-  
-      <div class="paper" id="hri23">
-      <a href="papers/Earthline2023.pdf">pdf</a> |
-      <a href="javascript:toggleblock('earthline23_abs')">abstract</a> |
-      <!-- <a shape="rect" href="javascript:togglebib('eccv22')" class="togglebib">bibtex</a> | -->
-      <a href="https://earthlinepublishers.com/index.php/ejms/article/view/710/438">EARTHLINE</a>
-  
-      <p align="justify"> <i id="earthline23_abs" style="display:none">A new mixed Poisson model is proposed as a better alternative for modelling count data in the presence of overdispersion and/or heavy-tail. The mathematical properties of the model were derived. The maximum likelihood estimation method is employed to estimate the model’s parameters and its applications to the three real data sets discussed. The model is used to model sets of frequencies that have been used in different literature on the subject. The results of the new model were compared with Poisson, Negative Binomial and Generalized Poisson-Sujatha distributions (POD, NBD and GPSD, respectively). The parameter estimates expected frequencies and the goodness-of-fit statistics under each model are computed using R software. The results show that the proposed PSD fits better than POD, NBD and GPSD for all the data sets considered. Hence, PSD is a better alternative provided to model count data exhibiting overdispersion property.</i></p>
-  
-  <!-- <pre xml:space="preserve">
-    @article{eze2023enhancing,
-      title={Enhancing human-robot collaboration by exploring intuitive augmented reality design representations},
-      author={Eze, Chrisantus and Crick, Christopher},
-      year={2023}
-    }
-  </pre> -->
+    <section id="contact" class="section-grid" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <div class="body-copy">
+        <p>I welcome conversations about mathematical and statistical research, computational science, quantitative methods, and independent scientific software.</p>
+        <p><a href="mailto:jbolaifa@gmail.com">jbolaifa@gmail.com</a></p>
+        <div class="links"><a href="https://www.linkedin.com/in/jbolaifa/">LinkedIn</a><a href="https://github.com/juliusolaifa">GitHub</a><a href="https://pypi.org/user/jbolaifa/">PyPI</a><a href="https://twitter.com/jbolaifa">X / Twitter</a></div>
       </div>
-    </td>
-  </tr>
-  <tr bgcolor="#ffffd0">
-    <td width="33%" valign="top" align="center"><a href="papers/Ejasa2014.pdf">
-    <img src="images/ejasa.png" alt="sym" width="90%" style="padding-top:1px;padding-bottom:1px;border-radius:15px">
-    <!-- ;border:1px solid black -->
-    </a></td>
-    <td width="67%" valign="top">
-      <p><a href="papers/Ejasa2014.pdf" id="HRI23">
-      <heading>A note on ridge regression modeling techniques</heading></a><br>
-      WB Yahya; JB Olaifa<br>
-      EJASA 2014
-      </p>
-  
-      <div class="paper" id="hri23">
-      <a href="papers/Ejasa2014.pdf">pdf</a> |
-      <a href="javascript:toggleblock('Ejasa14_abs')">abstract</a> |
-      <!-- <a shape="rect" href="javascript:togglebib('eccv22')" class="togglebib">bibtex</a> | -->
-      <a href="http://siba-ese.unisalento.it/index.php/ejasa/article/view/12502/12464">EJASA</a>
-  
-      <p align="justify"> <i id="Ejasa14_abs" style="display:none">In this study, the techniques of ridge regression model as alternative to the classical ordinary least square (OLS) method in the presence of correlated predictors were investigated. One of the basic steps for fitting efficient ridge regression models require that the predictor variables be scaled to unit lengths or to have zero means and unit standard deviations prior to parameters’ estimations. This was meant to achieve stable and efficient estimates of the parameters in the presence of multicollinearity in the data. However, despite the benefits of this variable transformation on ridge estimators, many published works on ridge regression practically ignored it in their parameters’ estimations. This work therefore examined the impacts of scaled collinear predictor variables on ridge regression estimators. Various results from simulation studies underscored the practical importance of scaling the predictor variables while fitting ridge regression models. A real life data set on import activities in the French economy was employed to validate the results from the simulation studies.</i></p>
-  
-  <!-- <pre xml:space="preserve">
-    @article{eze2023enhancing,
-      title={Enhancing human-robot collaboration by exploring intuitive augmented reality design representations},
-      author={Eze, Chrisantus and Crick, Christopher},
-      year={2023}
-    }
-  </pre> -->
-      </div>
-    </td>
-  </tr>
-  
-  </table>
-  
-  <!--
-  <table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
-    <tr><td><sectionheading>&nbsp;&nbsp;Teaching</sectionheading></td></tr>
-  </table>
-  <table width="100%" align="top" border="0" cellpadding="20">
-    <tr>
-      <td width="32%"><img src="images/cs189.jpg" alt="pacman" width="100%" style="border-radius:15px"></td>
-      <td width="68%" valign="top">
-        <p>
-          <a href="http://www-inst.eecs.berkeley.edu/~cs189/fa15/"><heading>CS189/289: Introduction to Machine Learning - Fall '15 (GSI) </heading></a><br>
-          <strong>Instructor</strong>: Prof. Alexei A. Efros and Dr. Isabelle Guyon<br>
-        </p>
-        <p>
-          <a href="http://www-inst.eecs.berkeley.edu/~cs280/sp16"><heading>CS280: Computer Vision - Spring '16 (GSI)</heading></a><br>
-          <strong>Instructor</strong>: Prof. Trevor Darrell and Prof. Alexei A. Efros<br>
-        </p>
-      </td>
-    </tr>
-  </table> -->
-  
-  <!-- <hr/>
-  
-  <table width="100%" align="center" border="0" cellpadding="10">
-    <tr><td>
-      <sectionheading>&nbsp;&nbsp;Selected Awards</sectionheading>
-      <ul>
-      <li> Google Faculty Research Award (2020)</li>
-      <li> Facebook Graduate Fellowship (2018-2020)</li>
-      <li> Nvidia Graduate Fellowship (2017-2018)</li>
-      <li> Snapchat Inc. Graduate Fellowship (2017)</li>
-      <li> Gold Medal in Computer Science at IIT Kanpur (2014)</li>
-      <li> Best Undergraduate Thesis Award at IIT Kanpur (2014)</li>
-      </ul>
-    </td></tr>
-  </table> -->
-  
-  <hr/>
-  
-  <table width="100%" align="center" border="0" cellspacing="0" cellpadding="2">
-      <tr><td><br><p align="right"><font size="1.5">
-      Modified version of template from <a href="http://www.cs.berkeley.edu/~barron/">here</a> and <a href="http://www.cs.cmu.edu/~dpathak/">here</a>
-      </font></p></td></tr>
-  </table>
-  
-    </td></tr>
-  </table>
-  <script>
-    function toggleblock(id) {
-      var x = document.getElementById(id);
-      if (x.style.display === "none") {
-        x.style.display = "block";
-      } else {
-        x.style.display = "none";
-      }
-    }
-
-    function hideblock(id) {
-      var x = document.getElementById(id);
-      x.style.display = "none";
-    }
-  </script>
-
-
-  <script xml:space="preserve" language="JavaScript">
-  hideallbibs();
-  </script>
-  <script xml:space="preserve" language="JavaScript">
-  hideblock('hri23_abs');
-  </script>
-  </body>
-  
-  </html>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footer-flex"><p>© 2026 Julius Olaifa</p><p><a href="#top">Back to top ↑</a></p></div>
+      <p>This is a personal website. Views expressed here are my own. Independent research and software presented here are not represented as work of, or endorsed by, Wells Fargo.</p>
+      <p>Previous website design adapted from academic templates by <a href="https://jonbarron.info/">Jon Barron</a> and <a href="https://www.cs.cmu.edu/~dpathak/">Deepak Pathak</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
